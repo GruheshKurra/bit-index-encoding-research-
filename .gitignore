@@ -4,3 +4,6 @@ __pycache__/
 *.nbc
 experiments/*.log
 .DS_Store
+
+# Local-only paper (Zenodo v2 source + PDF)
+paper/
